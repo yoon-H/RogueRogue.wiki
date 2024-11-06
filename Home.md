@@ -1,3 +1,3 @@
 Welcome to the RogueRogue wiki!
 
-### code convention
+[Code Convention](https://github.com/yoon-H/RogueRogue/wiki/Code-Convention)
